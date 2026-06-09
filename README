@@ -1,0 +1,8 @@
+│ Role        │ Email                      │ Password │
+├─────────────┼────────────────────────────┼──────────┤
+│ Super Admin │ admin@university.ac.rw     │ password │
+│ Registrar   │ registrar@university.ac.rw │ password │
+│ Lecturer    │ j.mugabo@university.ac.rw  │ password │
+│ Student     │ e.kwizera@university.ac.rw │ password
+
+THOSE ARE CREDENTIALS
